@@ -1,0 +1,105 @@
+#productBox{
+    width: 235px;
+    height: 350px;
+    /* background-color: red; */
+   margin: 0 20px 20px 0;
+   padding: 10px;
+   border-radius: 5px;
+   border: 1px solid gray;
+}
+
+
+#imgDivBox{
+    width: 100%;
+    height: 200px;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#imgDivBox img{
+    width: 65%;
+    /* height: 100%; */
+}
+
+#content{
+    width: 100%;
+    height: 125px;
+    /* background-color: red; */
+}
+
+#ProductName{
+    width: 100%;
+    height:56%;
+    /* background-color: aqua; */
+    padding: 7px;
+    overflow: hidden;
+}
+#ProductName p{
+  font-size: 13px;
+  font-weight: 500;
+}
+
+#Ratings{
+    width: 100%;
+    height: 22%;
+    /* background-color: blue; */
+    display: flex;
+}
+#number{
+    width: 27%;
+    height: 100%;
+    background-color: green;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+
+#review{
+    width: 77%;
+    height: 100%;
+    /* background-color: aqua; */
+    font-size: 10px;
+    padding-left: 7px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+#Price{
+    width: 100%;
+    height: 22%;
+    /* background-color: black; */
+    padding-left: 7px;
+    padding-top: 7px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#Bestseller{
+    width: auto;
+    height: 100%;
+    background-color: rgb(37, 149, 186);
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 500;
+    color: white;
+    padding: 1px 10px;
+}
+
+#MinOff{
+width: auto;
+height: auto;
+/* background-color: black; */
+color: green;
+padding: 0 10px; 
+font-weight: 600;
+}
+
+#Price h5{
+    font-size: 17px;
+}

@@ -1,0 +1,158 @@
+#product-page-main{
+    width: 100%;
+    height: auto;
+}
+
+#product-page-mainBox{
+    width: 100%;
+    height: auto;
+    /* background-color: red; */
+    display: flex;
+    padding: 25px 60px 25px 60px;
+}
+
+#mainBox1{
+width: 40%;
+height: 800px;
+/* background-color: aqua; */
+padding: 50px;
+border: 1px solid gray;
+border-radius: 5px;
+}
+
+#inner-imgBox{
+width: 100%;
+    height: auto;
+    padding: 25px;
+    /* background-color: red; */
+    /* object-fit: cover; */
+    border: 1px solid gray;
+}
+#imgBigBox{
+    width: 100%;
+    height: auto;
+    /* background-color: red; */
+    /* object-fit: cover; */
+}
+#imgBigBox img{
+    width: 100%;
+}
+
+#buttons{
+    width: 100%;
+    height: auto;
+    /* background-color:blue; */
+    /* padding: 50px; */
+    display: flex;
+    margin-top: 5px;
+    padding: 10px 0 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
+#btn1{
+ width: 48.5%;
+ height: 60px;
+ background-color: rgb(255, 159, 0);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ color: white;
+ border-radius: 7px;
+}
+
+#btn2{
+  width: 48.5%;
+ height: 60px;
+ background-color: rgb(251, 100, 27); 
+  display: flex;
+ justify-content: center;
+ align-items: center;
+ color: white; 
+ border-radius: 7px;
+}
+
+#mainBox2{
+width: 60%;
+height: 800px;
+overflow-y: auto;  
+/* background-color: black; */
+border-top: 1px solid gray;
+border-right: 1px solid gray;
+border-bottom: 1px solid gray;
+border-radius: 5px;
+padding: 25px;
+}
+
+#brandName{
+    font-weight: 700;
+}
+
+#productName{
+    font-weight:400;
+    margin: 15px 0 15px 0;
+}
+#rating{
+    background-color: green;
+    width: 50px;
+    height: auto;
+    /* padding: 5px 5px 5px 7px; */
+    padding-left: 7px;
+    color: white;
+    border-radius:5px;
+    display: flex;
+    margin: 0 0 10px 0;
+}
+
+#rating h5{
+    margin-top: 5px;
+}
+#deliveryDate{
+    font-weight: 600;
+}
+#replacement{
+    color:blue;
+}
+
+#specs{
+    width: 100%;
+    height:auto;
+    border: 1px solid gray;
+}
+#specs-header{
+    width: 100%;
+    height: auto;
+    padding: 15px 20px;
+    /* background-color: aqua; */
+    border-bottom: 1px solid gray;
+}
+
+#generalBox{
+    width: 100%;
+    height: auto;
+}
+
+
+#suggested{
+    width: 100%;
+    height: auto;
+    padding: 20px 0 20px 0;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+#inner-similar{
+    width: 91%;
+    height: auto;
+    /* padding: 25px; */
+    /* background-color: blue; */
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 20px 30px 8px 46px;
+}
+
+#inner-similar h4{
+ margin: 0 0 15px 10px;
+}
